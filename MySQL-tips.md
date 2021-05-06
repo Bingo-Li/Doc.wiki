@@ -1,5 +1,6 @@
 ### Version number compare
 SELECT * FROM versions WHERE version_number > '2.1.27'
+
 SELECT *
 FROM versions WHERE CONCAT(
         LPAD(SUBSTRING_INDEX(SUBSTRING_INDEX(version_number, '.', 1), '.', -1), 10, '0'),
