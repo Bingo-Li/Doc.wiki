@@ -102,4 +102,45 @@ if __name__ == "__main__":
     os.chmod(currDir,stat.S_IWRITE)
     ReplaceFile(currDir)
 
+import sys, os
+
+matches = []
+ProjectList = []
+path = r"Q:\transcripts\UIAutomation"
+
+def lister(rootpath):
+    for ChildPath in os.listdir(rootpath):
+            if "TestProject" in ChildPath:
+                ProjectList.append(ChildPath)
+
+    for projectName in ProjectList:
+        TempList1 = []
+        TempList2 = []
+        with open(r"c:\Temp\Count.txt", 'a+') as CountFile:
+            CountFile.write(projectName + '\n')
+
+            for (dirname, dirshere, fileshere) in os.walk(path + "\\" + projectName):
+                for filename in fileshere:
+                    if filename.endswith('.prop'):
+                        if "STC" in filename:
+                            TempList1.append(filename)
+
+                        if "RTC" in filename:
+                            TempList2.append(filename)
+
+                #with open(r"Q:\transcripts\UIAutomation\Count.txt", 'a+') as CountFile:
+            TempList1Len = str(len(TempList1))
+            CountFile.write(TempList1Len + "\n")
+            CountFile.write(str(len(TempList2)) + "\n")
+
+    # for name in matches:
+    #     print(name)
+
+
+if __name__ == "__main__":
+    if os.path.exists(r"c:\Temp\Count.txt"):
+        os.remove(r"c:\Temp\Count.txt")
+    lister(path)
+            
+
 
