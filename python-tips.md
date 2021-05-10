@@ -41,3 +41,65 @@ if __name__ == "__main__":
     for fileType in fileTypeList:
         for folderName in folderList:
             removeFile(currDir, folderName, fileType)
+
+import sys
+import os
+import shutil
+import stat
+import re
+
+
+currDir = r'Q:\transcripts\UIAutomation'
+#currDir = sys.path[0]
+
+pat = r"Common_Routines.getListItem(BaseUI.getBrowserList,"
+   
+def ReplaceFile(dir):
+    if os.path.isdir(dir):
+        for file in os.listdir(dir):
+            filePath = dir + '\\' + file
+            if not os.path.isdir(filePath):
+                # print(file)
+                # print(os.path.splitext(file)[1])
+                if os.path.splitext(file)[1] == ".svb":
+                    if ("TC" in file):                        
+                        file_change = os.path.splitext(file)[0]
+                        file_change_path = dir + '\\' + file_change + ".txt"
+
+                        with open(filePath, 'r') as scriptFile:
+                            try:
+                                with open(file_change_path, 'a+') as newScriptFile:
+                                    for line in scriptFile.readlines():
+                                        if pat in line:
+                                            strNum = re.search('([0-9]{1,2})', line).group()
+                                            # oldText = pat + strNum
+                                            strNumInt = int(strNum)
+                                            if strNumInt > 1:
+                                                replaceNumInt = strNumInt + 1
+                                                replaceNum =str(replaceNumInt)
+                                                newScriptFile.writelines(re.sub(strNum,replaceNum,line,count=1))
+                                            else:
+                                                print("Index less than 2: " + filePath)
+                                                newScriptFile.writelines(line)
+                                        else:
+                                            newScriptFile.writelines(line)
+                            except:
+                                    print("encode error: " + filePath)                 
+                        os.remove(filePath)
+                        os.rename(file_change_path,filePath)
+                            
+                            
+                        
+                        # file_change_path.encode(encoding='utf-8', errors='strict')
+                                        # line.replace(strNum,replaceNum)
+                             
+            else:
+                ReplaceFile(dir + '/'+ file)
+            
+
+
+if __name__ == "__main__":
+    os.chmod(currDir,stat.S_IWRITE)
+    ReplaceFile(currDir)
+
+
