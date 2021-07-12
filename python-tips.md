@@ -1,4 +1,4 @@
-import sys
+`import sys
 import os
 import shutil
 import stat
@@ -140,7 +140,7 @@ def lister(rootpath):
 if __name__ == "__main__":
     if os.path.exists(r"c:\Temp\Count.txt"):
         os.remove(r"c:\Temp\Count.txt")
-    lister(path)
+    lister(path)`
             
 
 
