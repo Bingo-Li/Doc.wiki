@@ -1,3 +1,5 @@
+安装不了的软件通过管理员运行cmd, 到软件包下运行程序即可安装
+
 1. Powertoys utools everything
 2. Sharex, OBS studio
 3. Xmind8 update9
