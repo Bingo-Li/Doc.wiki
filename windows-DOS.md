@@ -1,4 +1,4 @@
-`
+```
 get-process -id <process_id>
 
 wmic process where caption="node.exe" get processid,commandline # 根据进程名查看
@@ -14,4 +14,4 @@ taskkill /F /IM <process_name> # 通过name来kill进程
 get-wmiobject -query "select processid from win32_process where commandline like '%appium%'"
  
 get-wmiobject win32_process -filter "commandline like '%appium%'" | select-object processname,processid,commandline
-`
+```
