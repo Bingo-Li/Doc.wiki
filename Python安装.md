@@ -2,11 +2,12 @@
 
 Linux 修改源
 ```
-* cd ~/.pip   # 运行此命令切换目录
-* mkdir ~/.pip
-* cd ~/.pip
-* touch pip.conf #创建文件
-* sudo vi ~/.pip/pip.conf
+cd ~/.pip   # 运行此命令切换目录
+mkdir ~/.pip
+cd ~/.pip
+touch pip.conf #创建文件
+sudo vi ~/.pip/pip.conf
+
 [global] 
 index-url = https://pypi.tuna.tsinghua.edu.cn/simple
 [install]
