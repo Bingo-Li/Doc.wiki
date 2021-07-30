@@ -1,4 +1,4 @@
-`
+```
 import sys
 import os
 import shutil
@@ -27,9 +27,10 @@ def removeFile(dir,folder,postfix):
             if os.path.splitext(dir)[1] == ".prop":
                 if not os.path.exists(os.path.splitext(dir)[0]+".svb"):
                     os.remove(dir)
+```
 
 
-
+```
 # def removeReadOnly(func, path, _):
 #     os.chmod(path, stat.S_IWRITE)
 #     func(path)
@@ -42,7 +43,9 @@ if __name__ == "__main__":
     for fileType in fileTypeList:
         for folderName in folderList:
             removeFile(currDir, folderName, fileType)
+```
 
+```
 import sys
 import os
 import shutil
@@ -102,7 +105,10 @@ def ReplaceFile(dir):
 if __name__ == "__main__":
     os.chmod(currDir,stat.S_IWRITE)
     ReplaceFile(currDir)
+```
 
+
+```
 import sys, os
 
 matches = []
@@ -142,7 +148,7 @@ if __name__ == "__main__":
     if os.path.exists(r"c:\Temp\Count.txt"):
         os.remove(r"c:\Temp\Count.txt")
     lister(path)
-`
+```
 
             
 
