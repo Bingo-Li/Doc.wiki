@@ -42,5 +42,7 @@ python setup.py install
 
 pip install .
 
+pycharm 破解： ide-eval-resetter
+
 
 
