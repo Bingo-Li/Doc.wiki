@@ -24,5 +24,16 @@ index-url = https://pypi.tuna.tsinghua.edu.cn/simple
 trusted-host = https://pypi.tuna.tsinghua.edu.cn  # trusted-host 此参数是为了避免麻烦，否则使用的时候可能会提示不受信任
 ```
 
+setup.py 安装
+打开cmd
+到达安装目录
+python setup.py build
+python setup.py install
+或者：
+
+打开cmd
+到达安装目录
+pip install .
+
 
 
