@@ -27,6 +27,7 @@ trusted-host = https://pypi.tuna.tsinghua.edu.cn  # trusted-host 此参数是为
 setup.py 安装
 
 打开cmd
+
 到达安装目录
 
 python setup.py build
@@ -34,6 +35,7 @@ python setup.py build
 python setup.py install
 
 或者：
+
 打开cmd
 
 到达安装目录
