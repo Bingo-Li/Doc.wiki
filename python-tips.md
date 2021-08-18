@@ -147,6 +147,36 @@ if __name__ == "__main__":
     lister(path)
 ```
 
+```
+import os
+
+path = r"C:\Program Files\Python39\Lib\site-packages\playwright"
+needfindstr = "ms-playwright"
+
+
+def findAllFile(base, findstr):
+    for root, ds, fs in os.walk(base):
+        for f in fs:
+            dirf = os.path.join(root, f)
+            try:
+                f = open(dirf)
+                file_content = f.read()
+                if findstr in file_content:
+                    yield dirf
+                f.close()
+            except:
+                pass
+
+def main():
+    for i in findAllFile(path, needfindstr):
+        print(i)
+
+
+if __name__ == '__main__':
+    main()
+
+```
+
             
 
 
