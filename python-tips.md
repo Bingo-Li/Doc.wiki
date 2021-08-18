@@ -27,10 +27,7 @@ def removeFile(dir,folder,postfix):
             if os.path.splitext(dir)[1] == ".prop":
                 if not os.path.exists(os.path.splitext(dir)[0]+".svb"):
                     os.remove(dir)
-```
 
-
-```
 # def removeReadOnly(func, path, _):
 #     os.chmod(path, stat.S_IWRITE)
 #     func(path)
