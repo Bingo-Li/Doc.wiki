@@ -1,4 +1,5 @@
 ```
+#删除特定的文件
 import sys
 import os
 import shutil
@@ -43,7 +44,7 @@ if __name__ == "__main__":
 ```
 
 ```
-#
+#遍历文件替换文件中的字符串
 import sys
 import os
 import shutil
