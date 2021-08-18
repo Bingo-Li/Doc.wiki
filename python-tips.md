@@ -43,6 +43,7 @@ if __name__ == "__main__":
 ```
 
 ```
+#
 import sys
 import os
 import shutil
@@ -106,6 +107,7 @@ if __name__ == "__main__":
 
 
 ```
+#统计一个project下的测试文件
 import sys, os
 
 matches = []
