@@ -148,6 +148,7 @@ if __name__ == "__main__":
 ```
 
 ```
+#遍历文件夹中的所有文件，寻找拥有特定字符串的文件
 import os
 
 path = r"C:\Program Files\Python39\Lib\site-packages\playwright"
