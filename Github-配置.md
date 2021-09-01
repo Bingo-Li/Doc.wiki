@@ -6,5 +6,10 @@
 
 DOS下 ipconfig /flushdns
 
+Github520中有相关host配置
+
+FastGithub 开源加速github加载
+
+
 
 
