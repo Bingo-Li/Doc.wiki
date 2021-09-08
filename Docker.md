@@ -1,0 +1,1 @@
+出现初始化失败，需要删除文件夹 C:\Users\bingo\AppData\Roaming\Docker
