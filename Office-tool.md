@@ -6,3 +6,4 @@
 4. VLC media player
 5. 7 zip
 6. https://www.coolist.net/
+7. charles 破解 https://www.zzzmode.com/mytools/charles/
